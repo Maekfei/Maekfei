@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Maekfei&show_icons=true&theme=radical&include_all_commits=true" alt="Maekfei's GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maekfei&theme=radical&layout=compact" alt="Maekfei's Top Languages" />
 </p>
 
